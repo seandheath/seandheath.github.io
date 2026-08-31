@@ -1,0 +1,16 @@
+{
+  "ignoreFolders": [
+    ".git/",
+    ".obsidian/",
+    "templates/"
+  ],
+  "renameFileTypes": [
+    "png",
+    "jpg",
+    "gif",
+    "pdf"
+  ],
+  "renameOnlyLinkedAttachments": true,
+  "mergeTheSameAttachments": true,
+  "savePreviousName": false
+}

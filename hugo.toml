@@ -1,0 +1,33 @@
+baseURL = 'https://seandheath.com'
+title = 'Sean Heath'
+theme = 'hugo-coder'
+locale = 'en-US'
+defaultcontentlanguage = "en"
+enableRobotsTXT = true
+
+[pagination]
+pagerSize = 20
+
+[markup.highlight]
+style = "github-dark"
+
+[[menu.main]]
+    name = "Blog"
+    weight = 1
+    url = "posts/"
+
+[params]
+    author = "Sean Heath"
+    info = "Marine, Electrical and Computer Engineer, Penetration Tester"
+    colorScheme = "auto"
+
+[[params.social]]
+    name = "Github"
+    icon = "fa-brands fa-github fa-2x"
+    weight = 1
+    url = "https://github.com/seandheath"
+[[params.social]]
+    name = "LinkedIn"
+    icon = "fa-brands fa-linkedin fa-2x"
+    weight = 2
+    url = "https://linkedin.com/in/sdheath"

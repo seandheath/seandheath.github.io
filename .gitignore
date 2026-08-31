@@ -1,0 +1,20 @@
+# Hugo build output and caches
+/public/
+/resources/
+/.hugo_build.lock
+
+# Preserved checkout of the previous generated-site repository
+/legacy-public/
+
+# Themes no longer used by this site
+/themes/ananke/
+/themes/hugo-book/
+
+# Obsidian machine-local state and downloaded plugin bundles
+/.obsidian/workspace*.json
+/.obsidian/plugins/obsidian-shellcommands/
+/.obsidian/plugins/*/main.js
+/.obsidian/plugins/*/manifest.json
+/.obsidian/plugins/*/styles.css
+/.trash/
+.DS_Store
